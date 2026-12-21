@@ -9,9 +9,9 @@ pipeline {
             }
         }
 
-        stage('Run Script') {
+      stage('Run Script') {
     steps {
-        echo 'Executing app.py...'
+        echo 'Executing first.py...'
         bat 'C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python313\\python.exe first.py'
     }
 }
@@ -34,3 +34,4 @@ pipeline {
         }
     }
 }
+
