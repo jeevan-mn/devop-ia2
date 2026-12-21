@@ -10,11 +10,12 @@ pipeline {
         }
 
         stage('Run Script') {
-            steps {
-                echo 'Executing app.py...'
-                bat 'C:\Users\STUDENT\AppData\Local\Programs\Python\Python313\python.exe'
-            }
-        }
+    steps {
+        echo 'Executing app.py...'
+        bat 'C:\\Users\\STUDENT\\AppData\\Local\\Programs\\Python\\Python313\\python.exe app.py'
+    }
+}
+
 
         stage('Verify Build') {
             steps {
