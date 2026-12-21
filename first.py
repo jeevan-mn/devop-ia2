@@ -1,1 +1,1 @@
-print("Devops exam labia2")
+print("Devops examia2")
